@@ -1,0 +1,38 @@
+# Gradle
+.gradle/
+build/
+*/build/
+
+# Local configuration
+local.properties
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+*.hprof
+
+# Logs
+*.log
+
+# APKs and AABs
+*.apk
+*.ap_
+*.aab
+
+# NDK / CMake
+.externalNativeBuild/
+.cxx/
+
+# Captures
+captures/
+
+# Misc
+*.orig
+*.rej
+*.bak
+
+# Kotlin specific
+*.kotlin_module
+
+# Generated files
+gen/
