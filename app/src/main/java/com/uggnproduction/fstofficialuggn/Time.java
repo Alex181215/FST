@@ -55,6 +55,8 @@ public class Time extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_time);
 
+        Toast.makeText(this, "Еуче", Toast.LENGTH_SHORT).show();
+
         mp = MediaPlayer.create(this, R.raw.click);
 
         prefs = getSharedPreferences("time_prefs", MODE_PRIVATE);
